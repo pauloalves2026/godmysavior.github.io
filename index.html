@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f472b6">
+    <meta name="description" content="GOD MY SAVIOR — Armazenamento em nuvem seguro. Upload, pastas, download com proteção total.">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="GOD MY SAVIOR">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="GOD MY SAVIOR">
+    <link rel="manifest" href="/manifest.json">
+    <link rel="apple-touch-icon" href="/assets/icons/icon-180.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>GOD MY SAVIOR — Armazenamento em Nuvem</title>
+    <script>
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", function () {
+                navigator.serviceWorker.register("/service-worker.js").catch(function () {});
+            });
+        }
+    </script>
+    <script defer src="/static/js/bundle.js"></script>
+    <script>
+        if(window.self!==window.top){
+            var s=document.createElement("script");
+            s.src="/visual-edit-overlay.js";
+            document.head.appendChild(s);
+            window.tailwind=window.tailwind||{};
+            tailwind.config={corePlugins:{preflight:false}};
+            var t=document.createElement("script");
+            t.src="https://cdn.tailwindcss.com";
+            document.head.appendChild(t);
+        }
+    </script>
+</head>
+<body>
+    <noscript>
+        Você precisa habilitar o JavaScript para usar este site.
+    </noscript>
+    <div id="root"></div>
+    <script>
+        (function(){
+            function c(){
+                var b=a.contentDocument||a.contentWindow.document;
+                if(b){
+                    var d=b.createElement("script");
+                    d.innerHTML="window.__CF$cv$params={r:'9f9a6e629eac577d',t:'MTc3ODQzMTcwMw=='};
+                    var a=document.createElement("script");
+                    a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';
+                    document.getElementsByTagName('head')[0].appendChild(a);
+                    ";
+                    b.getElementsByTagName('head')[0].appendChild(d)
+                }
+            }
+            if(document.body){
+                var a=document.createElement("iframe");
+                a.height=1;
+                a.width=1;
+                a.style.position='absolute';
+                a.style.top=0;
+                a.style.left=0;
+                a.style.border='none';
+                a.style.visibility='hidden';
+                document.body.appendChild(a);
+                if('loading'!==document.readyState) c();
+                else if(window.addEventListener) document.addEventListener('DOMContentLoaded',c);
+                else {
+                    var e=document.onreadystatechange||function(){};
+                    document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}
+                }
+            }
+        })();
+    </script>
+    <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"7f7b0fd8732c4326aae4b9d58d5c514a","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}'></script>
+</body>
+</html>

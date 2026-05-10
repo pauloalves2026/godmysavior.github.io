@@ -1,0 +1,6 @@
+<html>
+ <head></head>
+ <body>
+  { "name": "GOD MY SAVIOR — Armazenamento", "short_name": "GOD MY SAVIOR", "description": "Seu armazenamento em nuvem seguro. Upload, download, pastas e visualização direto no app.", "start_url": "/", "scope": "/", "display": "standalone", "orientation": "portrait", "background_color": "#000000", "theme_color": "#f472b6", "lang": "pt-BR", "dir": "ltr", "categories": ["productivity", "utilities"], "icons": [ { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" }, { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }, { "src": "/assets/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" }, { "src": "/assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" } ], "shortcuts": [ { "name": "Meus Arquivos", "url": "/?view=dashboard", "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192" }] } ] } 
+ </body>
+</html>
